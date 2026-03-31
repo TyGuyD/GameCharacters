@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "fp8PhnRMpKA=",
+  "dgSpecHash": "WUWSYgFjRLc=",
   "success": true,
   "projectFilePath": "C:\\Users\\TylerD\\Documents\\.netDB\\GameCharacters\\GameCharacters.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\TylerD\\.nuget\\packages\\nlog\\5.3.3\\nlog.5.3.3.nupkg.sha512"
+  ],
   "logs": []
 }
